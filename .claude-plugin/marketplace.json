@@ -1,0 +1,13 @@
+{
+  "name": "dina-skills",
+  "owner": {
+    "name": "Dina Farhat"
+  },
+  "plugins": [
+    {
+      "name": "construction-plan-review",
+      "source": "./",
+      "description": "Construction plan-set review + active-project document control as a Claude skill."
+    }
+  ]
+}

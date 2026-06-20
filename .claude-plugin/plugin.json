@@ -1,0 +1,20 @@
+{
+  "name": "construction-plan-review",
+  "version": "0.1.0",
+  "description": "Review construction/building plan sets like a seasoned plan checker and owner's rep — sheet by sheet across every discipline — plus active-project document control (revisions, ASIs, RFIs, shop drawings, inspection prep, trade views). Produces severity-ranked findings logs, plain-English summaries, code/agency compliance cross-checks, and drafted city-comment responses.",
+  "author": "Dina Farhat",
+  "homepage": "https://github.com/dinaf2026-web/construction-plan-review",
+  "repository": "https://github.com/dinaf2026-web/construction-plan-review",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "plan-review",
+    "plan-check",
+    "building-codes",
+    "title-24",
+    "owner-rep",
+    "permit",
+    "rfi",
+    "claude-skill"
+  ]
+}
