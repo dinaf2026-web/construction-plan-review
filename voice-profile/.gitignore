@@ -1,0 +1,10 @@
+# Samples are real writing. Keep them local unless the repo is private and
+# everything in voice-file/ has been redacted.
+voice-file/*.md
+voice-file/*.txt
+!voice-file/README.md
+!voice-file/_sample-template.md
+profiles/*.json
+voice-profile.json
+__pycache__/
+*.pyc

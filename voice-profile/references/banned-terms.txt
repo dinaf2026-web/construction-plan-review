@@ -1,0 +1,112 @@
+# Machine-readable banned list. One term per line.
+# Format:  term => replacement        (replacement optional)
+# Matching is case-insensitive, whole-word, whitespace-flexible.
+# Comments start with #. Edit freely — this file is meant to grow.
+#
+# Seeded from my-ai-brain "Never write these" and humanize-writing "Kill List".
+# Every line here came from a real correction. Add to it when you make another.
+
+# ---- my-ai-brain: never write these (formal-clothes phrasing) ----
+carries that adjudication into effect => implements it
+is of the latter character => that is what happened here
+the order rests on => the order is governed by
+conditions entry on => requires
+that limitation is immaterial => that limit does not matter
+poses no obstacle => does not bar
+supplying the plan-facing terms => supplying the terms the plan needs
+notwithstanding the death of either party => even after one party dies
+is not subject to => does not apply to
+does not reach => does not apply to
+thereafter => then
+enactments => laws
+shall be deemed => is
+prior to => before
+subsequent to => after
+in the event that => if
+pursuant to => under
+utilize => use
+commence => start
+ascertain => find out
+
+# ---- humanize-writing: kill list ----
+delve => look at
+dive into => look at
+leverage => use
+seamless => smooth
+robust => strong
+cutting-edge => new
+tapestry => mix
+beacon => guide
+furthermore => also
+moreover => also
+in conclusion => cut it, end differently
+transformative => significant
+pivotal => key
+myriad => many
+comprehensive => full
+empower => say what it actually does
+unleash => say what it actually does
+ignite => say what it actually does
+but here's the kicker => just say the thing
+real talk => just say the thing
+here's the truth => just say the thing
+
+# ---- AI vocabulary that reads as filler ----
+aims to
+align with
+crucial
+curated
+elevate
+embark
+emphasizing
+enduring
+enhance => improve
+fostering
+garner
+groundbreaking
+insurmountable
+interplay
+intricate
+multifaceted
+nuanced
+realm => area
+revolutionary
+showcase => show
+streamline => simplify
+synergy
+testament
+underscore => show
+vibrant
+nestled
+in the heart of
+must-visit
+boasts a => has
+stands as a testament
+evolving landscape
+in today's fast-paced
+now more than ever
+
+# ---- chatbot artifacts and filler ----
+i hope this helps
+let me know if
+great question
+i hope this finds you well
+please don't hesitate to reach out
+as per my previous email
+circling back
+it is important to note that
+it's important to note that
+in order to => to
+due to the fact that => because
+at this point in time => now
+has the ability to => can
+it could be argued
+it's worth noting
+generally speaking
+
+# ---- LinkedIn / social tells ----
+excited to share
+humbled to announce
+thrilled to be
+drop a heart if
+save this post
