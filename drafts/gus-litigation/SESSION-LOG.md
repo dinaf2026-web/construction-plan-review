@@ -84,9 +84,9 @@ is needed):**
 
 ## Open threads for a future session
 
+Logistics only. The legal analysis — the conflict, the waiver question, the demurrer
+strategy — belongs to the attorneys, not to this log.
+
 - Response from RGS counsel on whether they will appear at Tuesday's MSC.
-- Whether a court notification and continuance request became necessary.
-- Whether any conflict waiver actually exists — if the firm jointly represented RGS,
-  Gus, and Ray without one, that materially changes the fee-allocation question.
 - Delivery status of both file productions and the fee accounting.
-- Confirmation of the AGN and demurrer readings above.
+- Confirmation of the AGN and demurrer readings above, if a follow-up email is needed.
