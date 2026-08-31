@@ -3,7 +3,7 @@
 **From:** Gus
 **To:** [current litigation counsel — Gus to fill in]
 **Matter:** Litigation against RGS (parties include Gus, Ray, and others)
-**Status:** Draft, ready to send. Recipient line intentionally blank.
+**Status:** SENT 2026-08-31 by Gus. Recipient line was filled in by Gus at send time.
 
 **Key facts confirmed by client:** No substitution of attorney filed; no motion to be relieved filed; Gus has signed nothing — no substitution, no consent to withdraw, no conflict waiver. MSC is Tuesday.
 

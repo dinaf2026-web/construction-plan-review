@@ -3,7 +3,7 @@
 **From:** Gus
 **To:** [counsel on the AJ matter — Gus to fill in]
 **Matter:** Litigation against AJ (AJ = petitioner / cross-defendant)
-**Status:** Draft, ready to send. Recipient line intentionally blank.
+**Status:** SENT 2026-08-31 by Gus. Recipient line was filled in by Gus at send time.
 
 **Open items to confirm before sending:** (1) "AGN" in the dictation was read as AJ and his attorneys — if AGN is a separate party or third party, item 2 should be split into its own request. (2) "Demora" was read as the demurrer — the draft assumes one has been filed or sustained with leave to amend; soften if counsel is amending preemptively.
 
